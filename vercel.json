@@ -1,5 +1,11 @@
 {
   "buildCommand": "npm run build",
+  "rewrites": [
+    {
+      "source": "/api/v1/:path*",
+      "destination": "/api/dispatch?__jewelpro_path=v1/:path*"
+    }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",
