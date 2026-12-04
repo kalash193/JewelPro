@@ -1,0 +1,74 @@
+# Local environment files and secrets
+.env
+.env.*
+.envrc
+.envrc.*
+*.env
+*.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+out/
+coverage/
+.nyc_output/
+
+# Framework and tool-generated local state/caches
+.vercel/
+.vite/
+.cache/
+.parcel-cache/
+.turbo/
+*.tsbuildinfo
+*.timestamp-*
+server/src/generated/
+
+# Logs and diagnostic output
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.stackdump
+
+# Test reports and temporary files
+playwright-report/
+test-results/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*~
+*.swp
+*.swo
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDE state
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.vs/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
